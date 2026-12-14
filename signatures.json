@@ -2,7 +2,7 @@
  "format": 1,
  "updated": "2026-12-14",
  "min_app": "0.1.0",
- "app": "0.2.0",
+ "app": "0.2.1",
  "builds": [
   "6B03574B",
   "6B1F0313"
@@ -94,30 +94,6 @@
     }
    ]
   },
-  "use_skill": {
-   "type": "function",
-   "patterns": [
-    {
-     "id": "P43",
-     "type": "function",
-     "pattern": "40 53 55 57 41 56 48 83 EC ?? 48 8B F9 45 8B F1 48 8B 89 ?? ?? 00 00 41 0F B6 E8 8B DA B8 02 00 00 00",
-     "match_rva_2457": 8977344,
-     "match_count_2457": 1,
-     "match_adjust": 0,
-     "require_unwind": true
-    },
-    {
-     "id": "P44",
-     "type": "relative_call",
-     "pattern": "48 8B 45 10 45 33 C9 45 33 C0 C7 44 24 20 FF FF FF FF 48 8B CB 8B 50 10 E8 ?? ?? ?? ??",
-     "match_rva_2457": 10160846,
-     "match_count_2457": 1,
-     "call_offset": 24,
-     "call_disp_offset": 1,
-     "call_instruction_length": 5
-    }
-   ]
-  },
   "post_message": {
    "type": "relative_call",
    "patterns": [
@@ -138,6 +114,18 @@
      "match_rva_2457": 8537524,
      "match_count_2457": 1,
      "match_adjust": -20,
+     "require_unwind": true
+    }
+   ]
+  },
+  "goblin_cast_skill": {
+   "type": "function",
+   "patterns": [
+    {
+     "id": "W08",
+     "type": "function",
+     "pattern": "44 89 44 24 18 53 57 41 57 48 83 EC 40 48 63 FA 48 8B D9 0F 29 74 24 30 45 0F B6 F9 0F 29 7C 24 20 48 8B 8C F9 ?? ?? 00 00 48 85 C9 0F 84 ?? ?? ?? ?? 48 8B 49 08 48 8B 01 FF 50 10 3C 02 74 16 48 8B 84 FB ?? ?? 00 00 48 8B 48 08 48 8B 01 FF 50 10 3C 0B 75 1E 8B 44 24 70 25 00 00 00 C0 3D",
+     "match_adjust": 0,
      "require_unwind": true
     }
    ]
