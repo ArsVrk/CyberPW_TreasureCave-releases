@@ -1,0 +1,123 @@
+{
+ "format": 1,
+ "updated": "2026-12-14",
+ "min_app": "0.1.0",
+ "app": "0.1.0",
+ "builds": [
+  "6B03574B",
+  "6B1F0313"
+ ],
+ "signatures": {
+  "engine": {
+   "type": "rip_relative",
+   "patterns": [
+    {
+     "id": "P02",
+     "type": "rip_relative",
+     "pattern": "48 8B 05 ?? ?? ?? ?? 45 33 C0 41 8B D6 48 8B 48 38 48 8B 41 48 48 8B 48 48 E8 ?? ?? ?? ?? 48 85 C0",
+     "match_rva_2457": 9038229,
+     "match_count_2457": 1,
+     "disp_offset": 3,
+     "instruction_length": 7
+    },
+    {
+     "id": "P03",
+     "type": "rip_relative",
+     "pattern": "48 8B 05 ?? ?? ?? ?? 4C 8D 4C 24 ?? 8B 92 44 01 00 00 45 33 C0 48 8B 88 E8 03 00 00 E8 ?? ?? ?? ??",
+     "match_rva_2457": 8992987,
+     "match_count_2457": 1,
+     "disp_offset": 3,
+     "instruction_length": 7
+    }
+   ]
+  },
+  "route_singleton": {
+   "type": "rip_relative",
+   "patterns": [
+    {
+     "id": "E01",
+     "type": "rip_relative",
+     "pattern": "48 8D 0D ?? ?? ?? ?? E8 ?? ?? ?? ?? 48 8D 0D ?? ?? ?? ?? E8 ?? ?? ?? ?? 48 8B 0D ?? ?? ?? ?? 48 85 C9 74 09",
+     "match_rva_2457": 12231892,
+     "match_count_2457": 1,
+     "disp_offset": 3,
+     "instruction_length": 7
+    }
+   ]
+  },
+  "task_templ_vtbl": {
+   "type": "rip_relative",
+   "patterns": [
+    {
+     "id": "TT1",
+     "type": "rip_relative",
+     "pattern": "48 8D 05 ?? ?? ?? ?? 48 89 01 48 8B 89 D8 05 00 00 48 85 C9 74 ?? 48 39 B9 F0 05 00 00",
+     "match_rva_2457": 11220386,
+     "match_count_2457": 1,
+     "disp_offset": 3,
+     "instruction_length": 7,
+     "readonly_target": true
+    },
+    {
+     "id": "TT2",
+     "type": "rip_relative",
+     "pattern": "48 8D 05 ?? ?? ?? ?? 48 89 03 0F 57 C9 48 89 AB B0 04 00 00",
+     "match_rva_2457": 11219849,
+     "match_count_2457": 1,
+     "disp_offset": 3,
+     "instruction_length": 7,
+     "readonly_target": true
+    }
+   ]
+  },
+  "queue_path_move": {
+   "type": "relative_call",
+   "patterns": [
+    {
+     "id": "P06",
+     "type": "relative_call",
+     "pattern": "8B 88 08 01 00 00 39 4B 1C 75 ?? 48 8D 4B 10 45 33 C0 33 D2 E8 ?? ?? ?? ??",
+     "match_rva_2457": 6904991,
+     "match_count_2457": 1,
+     "call_offset": 20,
+     "call_disp_offset": 1,
+     "call_instruction_length": 5
+    },
+    {
+     "id": "P07",
+     "type": "function",
+     "pattern": "41 8B F8 8B F2 48 8B D9 E8 ?? ?? ?? ?? 4C 8B 0D ?? ?? ?? ?? 4C 39 48 30 75 ?? B9 18 00 00 00 E8 ?? ?? ?? ??",
+     "match_rva_2457": 10248959,
+     "match_count_2457": 1,
+     "match_adjust": -15,
+     "require_unwind": true
+    }
+   ]
+  },
+  "use_skill": {
+   "type": "function",
+   "patterns": [
+    {
+     "id": "P43",
+     "type": "function",
+     "pattern": "40 53 55 57 41 56 48 83 EC ?? 48 8B F9 45 8B F1 48 8B 89 ?? ?? 00 00 41 0F B6 E8 8B DA B8 02 00 00 00",
+     "match_rva_2457": 8977344,
+     "match_count_2457": 1,
+     "match_adjust": 0,
+     "require_unwind": true
+    },
+    {
+     "id": "P44",
+     "type": "relative_call",
+     "pattern": "48 8B 45 10 45 33 C9 45 33 C0 C7 44 24 20 FF FF FF FF 48 8B CB 8B 50 10 E8 ?? ?? ?? ??",
+     "match_rva_2457": 10160846,
+     "match_count_2457": 1,
+     "call_offset": 24,
+     "call_disp_offset": 1,
+     "call_instruction_length": 5
+    }
+   ]
+  }
+ },
+ "structural": {}
+}
