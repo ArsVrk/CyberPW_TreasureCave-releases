@@ -2,7 +2,7 @@
  "format": 1,
  "updated": "2026-12-14",
  "min_app": "0.1.0",
- "app": "0.1.0",
+ "app": "0.2.0",
  "builds": [
   "6B03574B",
   "6B1F0313"
@@ -115,6 +115,30 @@
      "call_offset": 24,
      "call_disp_offset": 1,
      "call_instruction_length": 5
+    }
+   ]
+  },
+  "post_message": {
+   "type": "relative_call",
+   "patterns": [
+    {
+     "id": "P08",
+     "type": "relative_call",
+     "pattern": "BA 4A 01 00 00 48 C7 44 24 ?? 03 00 00 00 48 8B 49 38 E8 ?? ?? ?? ??",
+     "match_rva_2457": 10249079,
+     "match_count_2457": 1,
+     "call_offset": 18,
+     "call_disp_offset": 1,
+     "call_instruction_length": 5
+    },
+    {
+     "id": "P09",
+     "type": "function",
+     "pattern": "41 8B F1 41 8B F8 8B DA 48 8B E9 48 8D 4C 24 ?? E8 ?? ?? ?? ?? 90 89 5C 24 ?? 89 7C 24 ?? 89 74 24 ??",
+     "match_rva_2457": 8537524,
+     "match_count_2457": 1,
+     "match_adjust": -20,
+     "require_unwind": true
     }
    ]
   }
